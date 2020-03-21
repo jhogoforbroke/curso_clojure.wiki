@@ -1,0 +1,11 @@
+## Indice de aulas
+
+#### Curso 1
+
+- [Uso Basico de funções](https://github.com/jhogoforbroke/curso_clojure/commit/393a36467db4b8549d5296a323a7d6d4f8b29060)
+
+- [Trabalhando com Arrays](https://github.com/jhogoforbroke/curso_clojure/commit/f3fff598d1c89d17a8906067235df2e35216de9a)
+
+- [Trabalhando com HashMaps](https://github.com/jhogoforbroke/curso_clojure/commit/af4ae187f70d7978c974ac625f732f9f1f152721)
+
+- [Trabalhando com Hashmaps 2](https://github.com/jhogoforbroke/curso_clojure/commit/7d86602425744fdd180900c2ed6b99dfa595df0c)
