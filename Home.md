@@ -9,3 +9,9 @@
 - [Trabalhando com HashMaps](https://github.com/jhogoforbroke/curso_clojure/commit/af4ae187f70d7978c974ac625f732f9f1f152721)
 
 - [Trabalhando com Hashmaps 2](https://github.com/jhogoforbroke/curso_clojure/commit/7d86602425744fdd180900c2ed6b99dfa595df0c)
+
+#### curso 2
+
+- [trabalhando com arrays 2](https://github.com/jhogoforbroke/curso_clojure/commit/bf948f2a1b8caf65766a96d1ef4e979d163fa940)
+
+- [loops e recursao](https://github.com/jhogoforbroke/curso_clojure/commit/30baaeda98ce2420805c0ee49af6b1dda3369a20)
