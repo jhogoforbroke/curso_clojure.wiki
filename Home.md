@@ -21,3 +21,9 @@
 - [trabalhando com mapas 2](https://github.com/jhogoforbroke/curso_clojure/commit/cfd9c03622853b4d05f5996c071b8cbb8b609466)
 
 - [comportamento eager e lazy](https://github.com/jhogoforbroke/curso_clojure/commit/b290b0273d6801feb5c0595a9098631dd83a673e)
+
+#### curso 3
+
+- [coleções](https://github.com/jhogoforbroke/curso_clojure/commit/047e774fe619d1719453090be513e1f0c6b194f4)
+
+- [trabalhando com filas](https://github.com/jhogoforbroke/curso_clojure/commit/fc29b37a69c4737f1c7f29ed47c639a07a0f9f0e)
