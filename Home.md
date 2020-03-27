@@ -27,3 +27,11 @@
 - [coleções](https://github.com/jhogoforbroke/curso_clojure/commit/047e774fe619d1719453090be513e1f0c6b194f4)
 
 - [trabalhando com filas](https://github.com/jhogoforbroke/curso_clojure/commit/fc29b37a69c4737f1c7f29ed47c639a07a0f9f0e)
+
+- [atomicidade](https://github.com/jhogoforbroke/curso_clojure/commit/cfe90d187e9131a6fad9ae6fa3fa1dbaa1198a79)
+
+- [paralelismo](https://github.com/jhogoforbroke/curso_clojure/commit/bf3db1d086f3a391ee95ff80b8de42496836146c)
+
+- [atomicidade 2](https://github.com/jhogoforbroke/curso_clojure/commit/7866a8f96e8f817819a9b08daa6f86153b6db7cc)
+
+- [dosync ref-set e alter](https://github.com/jhogoforbroke/curso_clojure/commit/8b03dff07fac4ea89bb9b487140c41980d4563d8)
