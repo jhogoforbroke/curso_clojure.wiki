@@ -35,3 +35,5 @@
 - [atomicidade 2](https://github.com/jhogoforbroke/curso_clojure/commit/7866a8f96e8f817819a9b08daa6f86153b6db7cc)
 
 - [dosync ref-set e alter](https://github.com/jhogoforbroke/curso_clojure/commit/8b03dff07fac4ea89bb9b487140c41980d4563d8)
+
+- [futures](https://github.com/jhogoforbroke/curso_clojure/commit/52f5a71db8aa431b91440c90d9a2d000bf40e08d)
